@@ -1,0 +1,8 @@
+google-cloud-aiplatform
+google-auth
+tensorflow
+tensorflow-hub
+numpy
+Pillow
+matplotlib
+python-dotenv
